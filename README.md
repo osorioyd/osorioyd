@@ -1,4 +1,4 @@
-![](https://komarev.com/ghpvc/?username=osoy3n&color=blue&style=flat)
+![](https://komarev.com/ghpvc/?username=osorioyd&color=blue&style=flat)
 <h1 align="left">Hello 👋 People, I’m Yohan Osorio</h1>
 
 - 👨‍💻 I'm DevOps Engineer
@@ -48,7 +48,7 @@
 ## ⚙️ &nbsp;GitHub Analytics
 
 <p align="center">
-    <img width="530em" src="https://github-readme-stats.shion.dev/api?username=osoy3n&show_icons=true&theme=vision-friendly-dark" alt="osoy3n's stats"/>
-    <img width="530em" src="https://github-readme-stats.shion.dev/api/top-langs/?username=osoy3n&layout=compact&theme=vision-friendly-dark" alt="osoy3n's most languages"/>
+    <img width="530em" src="https://github-readme-stats.vercel.app/api?username=osorioyd&show_icons=true&theme=vision-friendly-dark" alt="osorioyd's stats"/>
+    <img width="530em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=osorioyd&layout=compact&theme=vision-friendly-dark" alt="osorioyd's most languages"/>
 </p>
-<p align="center">The statistics are provided by <a href="https://github-readme-stats.vercel.app">github-readme-stats</a>. If the images fail to load the service may be temporarily down - visit my <a href="https://github.com/osoy3n">GitHub profile</a> to view the statistics directly.</p>
+<p align="center">The statistics are provided by <a href="https://github-readme-stats.vercel.app">github-readme-stats</a>. If the images fail to load the service may be temporarily down - visit my <a href="https://github.com/osorioyd">GitHub profile</a> to view the statistics directly.</p>
